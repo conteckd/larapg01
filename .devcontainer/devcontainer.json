@@ -1,0 +1,21 @@
+{
+  "name": "Laravel Dev",
+
+  "image": "mcr.microsoft.com/devcontainers/php:8.2",
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "onecentlin.laravel-extension-pack",
+        "bmewburn.vscode-intelephense-client",
+        "ryannaddy.laravel-artisan",
+        "mikestead.dotenv",
+        "github.copilot",
+        "github.copilot-chat"
+      ],
+      "settings": {
+        "editor.formatOnSave": true
+      }
+    }
+  }
+}
